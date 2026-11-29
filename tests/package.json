@@ -1,0 +1,8 @@
+{
+  "name": "folio-tests",
+  "private": true,
+  "description": "Browser tests for Folio (the app itself has no npm dependencies).",
+  "devDependencies": {
+    "playwright": "1.65.0"
+  }
+}
